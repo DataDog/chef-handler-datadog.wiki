@@ -1,4 +1,13 @@
-Status: **draft**
+Status: **SUPERSEDED**
+
+In chef-handler-datadog 0.9.0, the behavior has shifted to allow a user-defined override for the tag prefix, deffaulting to the existing `tag:` prefix.
+
+This parameter must be passed along from the chef-datadog cookbook's resource, controlled via an attribute.
+
+We do not expect to change the default behavior any time soon.
+
+
+---
 
 # TL,DR
 
